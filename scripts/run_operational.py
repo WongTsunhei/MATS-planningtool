@@ -1503,14 +1503,23 @@ def read_snaptimes(filename):
 #generate_operational_mode(DT.datetime(2026,12,15,0,0),24,'1109',name='CROPFS',yaw=True,iterate=0,tle = tle)
 #generate_operational_mode(DT.datetime(2026,12,16,0,0),24,'1109',name='CROPFS',yaw=True,iterate=0,tle = tle)
 
+#generate_operational_mode(DT.datetime(2026,12,17,6,0),12,'1109',name='CROPFS',yaw=True,iterate=0,tle = tle)
+#generate_operational_mode(DT.datetime(2026,12,18,6,0),12,'1109',name='CROPFS',yaw=True,iterate=0,tle = tle)
+#generate_operational_mode(DT.datetime(2026,12,19,6,0),12,'1109',name='CROPFS',yaw=True,iterate=0,tle = tle)
+#generate_operational_mode(DT.datetime(2026,12,20,6,0),12,'1109',name='CROPFS',yaw=True,iterate=0,tle = tle)
+#generate_operational_mode(DT.datetime(2026,12,21,0,0),24,'1109',name='CROPFS',yaw=True,iterate=0,tle = tle)
+#generate_operational_mode(DT.datetime(2026,12,22,0,0),24,'1109',name='CROPFS',yaw=True,iterate=0,tle = tle)
+#generate_operational_mode(DT.datetime(2026,12,23,0,0),24,'1109',name='CROPFS',yaw=True,iterate=0,tle = tle)
+
+
 tle = get_MATS_tle()
 
-generate_operational_mode(DT.datetime(2026,12,17,6,0),12,'1109',name='CROPFS',yaw=True,iterate=0,tle = tle)
-generate_operational_mode(DT.datetime(2026,12,18,6,0),12,'1109',name='CROPFS',yaw=True,iterate=0,tle = tle)
-generate_operational_mode(DT.datetime(2026,12,19,6,0),12,'1109',name='CROPFS',yaw=True,iterate=0,tle = tle)
-generate_operational_mode(DT.datetime(2026,12,20,6,0),12,'1109',name='CROPFS',yaw=True,iterate=0,tle = tle)
-generate_operational_mode(DT.datetime(2026,12,21,0,0),24,'1109',name='CROPFS',yaw=True,iterate=0,tle = tle)
-generate_operational_mode(DT.datetime(2026,12,22,0,0),24,'1109',name='CROPFS',yaw=True,iterate=0,tle = tle)
-generate_operational_mode(DT.datetime(2026,12,23,0,0),24,'1109',name='CROPFS',yaw=True,iterate=0,tle = tle)
+generate_operational_mode(DT.datetime(2026,12,24,6,0),12,'1109',name='CROPFS',yaw=True,iterate=0,tle = tle)
+generate_operational_mode(DT.datetime(2026,12,25,0,0),24,'1109',name='CROPFS',yaw=True,iterate=0,tle = tle)
+generate_operational_mode(DT.datetime(2026,12,26,6,0),12,'1109',name='CROPFS',yaw=True,iterate=0,tle = tle)
+generate_operational_mode(DT.datetime(2026,12,27,0,0),24,'1109',name='CROPFS',yaw=True,iterate=0,tle = tle)
+generate_operational_mode(DT.datetime(2026,12,28,6,0),12,'1109',name='CROPFS',yaw=True,iterate=0,tle = tle)
+generate_operational_mode(DT.datetime(2026,12,29,0,0),24,'1109',name='CROPFS',yaw=True,iterate=0,tle = tle)
+generate_operational_mode(DT.datetime(2026,12,30,6,0),12,'1109',name='CROPFS',yaw=True,iterate=0,tle = tle)
 
 generate_overview("/home/julie/MATS/MATS-planningtool/data/Operational_dump/")  
